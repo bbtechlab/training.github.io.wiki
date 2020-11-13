@@ -1,3 +1,4 @@
+# Abstract
 This training seems to be like technical note for developing Android mobile apps. I tried to summary the basic acknowledgment of developing the Android mobile application as well as did practices by Java programming. This technical note followed the lessons "Developing Android Apps with Kotlin"( https://classroom.udacity.com/courses/ud9012) and https://developer.android.com/guide
 
 The lessons included 
