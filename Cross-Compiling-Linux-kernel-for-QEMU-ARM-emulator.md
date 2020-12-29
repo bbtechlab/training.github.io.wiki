@@ -1,4 +1,4 @@
-# Compiling Linux kernel for QEMU ARM emulator
+# Cross Compiling Linux kernel for QEMU ARM emulator
 ## 1. Install environment
 ```
 $ sudo apt-get install libncurses5-dev flex bison
