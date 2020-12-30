@@ -2,7 +2,7 @@
 ## 1. Install host environment
 Yêu cầu: Ubuntu 14.04LTS or higher
 ```
-$ sudo apt-get install libncurses5-dev flex bison
+$ sudo apt-get install libncurses5-dev flex bison libc6
 ```
 Cài đặt toolchains cho ARM
 Tải toolchains ở đây, https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads
