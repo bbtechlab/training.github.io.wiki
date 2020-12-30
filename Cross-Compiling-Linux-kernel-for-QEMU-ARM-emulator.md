@@ -61,13 +61,14 @@ $ ls -al arch/arm/boot/zImage
 -rwxr-x--- 1 vanquyen users 4823280 Dec 25 23:56 arch/arm/boot/zImage
 ```
 ## 3. Compiling BusyBox from source for ARM architecture
+```
 $ wget https://busybox.net/downloads/busybox-1.32.0.tar.bz2
 $ tar xjvf busybox-1.32.0.tar.bz2
 $ cd busybox-1.32.0
 $ export ARCH=arm
 $ export CROSS_COMPILE=arm-none-eabi-
 $ make defconfig && make -j 4 install
-
+```
 Khi qúa trình biên dịch kết thúc, chúng ta có kết quả nằm ở thư mục _install như sau:
 ```
 --------------------------------------------------
