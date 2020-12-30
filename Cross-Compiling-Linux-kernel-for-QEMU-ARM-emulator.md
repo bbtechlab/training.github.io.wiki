@@ -13,7 +13,7 @@ $ sudo wget https://sourcery.mentor.com/GNUToolchain/package12813/public/arm-non
 $ sudo tar -xvf arm-2014.05-28-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 $ sudo tar -xvf arm-2014.05-29-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2
 $ vi ~/.bashrc
-export PATH=/opt/toolchains/arm-2014.05/bin/:$PATH\
+export PATH=/opt/toolchains/arm-2014.05/bin/:$PATH
 $ source ~/.bashrc
 ```
 Nếu như chúng ta gõ lênh và kết quả hiện ra như sau thì toolchain cho ARM đã được cài <br>
