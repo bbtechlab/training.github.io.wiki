@@ -6,6 +6,7 @@ $ sudo apt-get install libncurses5-dev flex bison
 ```
 Cài đặt toolchains cho ARM
 Tải toolchains ở đây, https://elinux.org/ARMCompilers
+```
 $ cd /opt/toolchains/
 $ sudo wget https://sourcery.mentor.com/GNUToolchain/package12774/public/arm-none-eabi/arm-2014.05-28-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
 $ sudo wget https://sourcery.mentor.com/GNUToolchain/package12813/public/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2
