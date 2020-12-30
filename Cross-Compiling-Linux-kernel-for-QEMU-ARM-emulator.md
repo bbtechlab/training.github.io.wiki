@@ -1,12 +1,23 @@
 # Cross Compiling Linux kernel for QEMU ARM emulator
-## 1. Install environment
+## 1. Install host environment
+Yêu cầu: Ubuntu 14.04LTS or higher
 ```
 $ sudo apt-get install libncurses5-dev flex bison
-$ sudo apt-get install gcc-arm-linux-gnueabi
+```
+Cài đặt toolchains cho ARM
+Tải toolchains ở đây, https://elinux.org/ARMCompilers
+$ cd /opt/toolchains/
+$ sudo wget https://sourcery.mentor.com/GNUToolchain/package12774/public/arm-none-eabi/arm-2014.05-28-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
+$ sudo wget https://sourcery.mentor.com/GNUToolchain/package12813/public/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2
+$ sudo tar -xvf arm-2014.05-28-arm-none-eabi-i686-pc-linux-gnu.tar.bz2
+$ sudo tar -xvf arm-2014.05-29-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2
+$ vi ~/.bashrc
+export PATH=/opt/toolchains/arm-2014.05/bin/:$PATH\
+$ source ~/.bashrc
 ```
 Nếu như chúng ta gõ lênh và kết quả hiện ra như sau thì toolchain cho ARM đã được cài <br>
-$ arm-linux-gnueabi-gcc <br>
-arm-linux-gnueabi-gcc: fatal error: no input files
+$ arm-none-linux-gnueabi-gcc <br>
+arm-none-linux-gnueabi-gcc: fatal error: no input files
 ```
 $ sudo apt-get install qemu qemu-system-arm
 $ qemu-system-arm -M versatilepb -nographic -m 128
@@ -36,7 +47,7 @@ $ make ARCH=arm menuconfig
 ```
 Cuối cùng ta dùng lệnh sau để biên dịch nhân kernel thành ảnh zImage.
 ```
-$ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- all
+$ make ARCH=arm CROSS_COMPILE=arm-none-linux-gnueabi- all
 ```
 Chúng ta sẽ được kết quả như sau là ảnh kernel-5.10.2 đã được cross compile cho ARM target A9 là zImage 
 ```
@@ -55,7 +66,7 @@ $ wget https://busybox.net/downloads/busybox-1.32.0.tar.bz2
 $ tar xjvf busybox-1.32.0.tar.bz2
 $ cd busybox-1.32.0
 $ export ARCH=arm
-$ export CROSS_COMPILE=arm-linux-gnueabi-
+$ export CROSS_COMPILE=arm-none-linux-gnueabi-
 $ make defconfig && make -j 4 install
 
 Khi qúa trình biên dịch kết thúc, chúng ta có kết quả nằm ở thư mục _install như sau:
