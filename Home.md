@@ -4,4 +4,5 @@ Welcome to the training wiki!
 * [Cross Compiling Linux kernel for QEMU ARM emulator](https://github.com/bbtechlab/training.github.io/wiki/Cross-Compiling-Linux-kernel-for-QEMU-ARM-emulator)
 # Embedded-Linux-QEMU-labs
 * [lab1_toolchain](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab1_toolchains.md)
+* [lab2_kernel](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab2_kernel.md)
 # [Developing Android Apps](https://github.com/bbtechlab/training.github.io/wiki/Developing-Android-Apps)
