@@ -1,6 +1,6 @@
 Welcome to the training wiki!
 
-# [Embedded-Linux-Training-Course](https://github.com/bbtechlab/training.github.io/wiki/Embedded-Linux-Training-Course)
+# [Embedded-Linux-Training](https://github.com/bbtechlab/training.github.io/wiki/Embedded-Linux-Training-Course)
 * [Cross Compiling Linux kernel for QEMU ARM emulator](https://github.com/bbtechlab/training.github.io/wiki/Cross-Compiling-Linux-kernel-for-QEMU-ARM-emulator)
 # Embedded-Linux-QEMU-labs
 * [lab1_toolchains_buildroot](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab1_toolchains.md)
