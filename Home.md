@@ -8,5 +8,5 @@ Welcome to the training wiki!
 * [lab2_kernel](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab2_kernel.md)
 * [lab3_uboot](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab3_uboot.md)
 * [lab4_buildroot](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab4_buildroot.md)
-* [lab5_devicetree](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab4_devicetree.md)
+* [lab5_work with device tree](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab4_devicetree.md)
 # [Developing Android Apps](https://github.com/bbtechlab/training.github.io/wiki/Developing-Android-Apps)
