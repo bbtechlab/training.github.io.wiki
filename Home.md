@@ -11,6 +11,6 @@ Welcome to the training wiki!
     * Cross Compiling Bootloader - U-Boot for QEMU ARM emulator
 * [lab4_buildroot](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab4_buildroot.md)
     * Using buildroot to cross compile completly a embedded linux for QEMU ARM emulator
-* [lab5_work with device tree](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab4_devicetree.md)
+* [lab5_work with device tree](https://github.com/bbtechlab/training.github.io/blob/embedded_linux/qemu_labs/lab5_devicetree.md)
     * Working with Device Tree - Dummy platform driver's running on ARM Versatile Express Board Cortex A9/vexpress-a9
 # [Developing Android Apps](https://github.com/bbtechlab/training.github.io/wiki/Developing-Android-Apps)
